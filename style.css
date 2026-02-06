@@ -1,0 +1,283 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "roboto", sans-serif;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+
+li {
+  list-style: none;
+}
+.container {
+  max-width: 1140px;
+  margin: auto;
+}
+
+.flex {
+  display: flex;
+}
+
+.justify {
+  justify-content: center;
+}
+
+.justify-btwn {
+  justify-content: space-between;
+}
+
+.justify-arnd {
+  justify-content: space-around;
+}
+
+.justify-evn {
+  justify-content: space-evenly;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.topper {
+  background-color: oklch(85.2% 0.199 91.936);
+  padding: var(--p5);
+}
+
+.fixed {
+  position: sticky;
+}
+
+.gap05 {
+  gap: 05px;
+}
+
+.gap10 {
+  gap: 10px;
+}
+
+.gap20 {
+  gap: 20px;
+}
+
+.hover-white:hover {
+  color: var(--hover-white);
+}
+
+.frist-heading {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.learning {
+  background-color: var(--hover-color);
+  border-radius: 20px;
+  padding: 5px 10px;
+  color: white;
+  font-size: var(--font12);
+  font-weight: 600;
+}
+
+.learning:hover {
+  cursor: pointer;
+  background-color: rgb(59, 59, 59);
+}
+
+.close:hover {
+  background-color: oklch(81.487% 0.16633 88.741);
+}
+
+.header-sec {
+  background: var(--bg1);
+}
+
+.header {
+  flex-direction: column;
+}
+
+.navbar {
+  width: 70%;
+  color: var(--lightWhite);
+  font-size: var(--font14);
+  padding: 30px 0px;
+}
+
+.navbar:hover {
+  cursor: pointer;
+}
+
+.buttons button {
+  border: none;
+  color: var(--lightWhite);
+  font-size: var(--font14);
+  font-weight: 500;
+}
+
+button {
+  cursor: pointer;
+}
+
+.login {
+  background: var(--bg1);
+}
+
+.upgrade {
+  color: oklch(85.2% 0.199 91.936);
+  font-weight: 700;
+}
+
+.upgrade:hover {
+  cursor: pointer;
+  color: oklch(81.487% 0.16633 88.741);
+}
+
+.sign-up {
+  padding: 8px 30px;
+  background: #1447e6;
+  color: white;
+  border-radius: 20px;
+}
+
+.sign-up:hover {
+  background: #2157fa;
+}
+
+.roadmap-sec {
+  text-align: center;
+  width: 70%;
+  color: var(--lightWhite);
+  padding: 75px 0px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.roadmap-sec p {
+  font-size: var(--font18);
+  line-height: 1.5;
+}
+
+.roadmap-sec h1 {
+  color: #ad46ff;
+  font-size: 50px;
+  margin-bottom: var(--p20);
+  /* background-image:linear-gradient(to bottom, white, #ad46ff) */
+  background: -webkit-linear-gradient(#fff, #ad46ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.roadmap-sh {
+  font-weight: 600;
+}
+
+main {
+  background: var(--bg1);
+}
+
+.cards-section {
+  /* width: 70%; */
+  padding-top: var(--p30);
+  padding-bottom: var(--p30);
+}
+
+.center-section button {
+  background: var(--bg1);
+  border: 0.2px solid var(--line);
+  padding: 8px 12px;
+  color: var(--lightWhite);
+  border-radius: 10px;
+  font-size: var(--font16);
+}
+
+.line {
+  background-color: var(--line);
+  padding: 0.2px 0px;
+  /* width: 580px; */
+  width: 43%;
+}
+
+.best-line {
+  width: 45%;
+}
+
+.cards-parent {
+  width: 70%;
+  margin: auto;
+  box-sizing: border-box;
+  margin-top: 5px;
+  flex-wrap: wrap;
+}
+
+.card {
+  padding: var(--p10);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  width: 32.9%;
+  color: var(--lightWhite);
+  background: var(--bg2);
+}
+
+.card:hover {
+  cursor: pointer;
+  border: 1px solid white;
+}
+
+.create-card {
+  padding: 18px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  width: 32.9%;
+  color: var(--lightWhite);
+}
+
+.create-card:hover {
+  cursor: pointer;
+  border: 1px dashed white;
+  background: var(--bg2);
+}
+
+.card img {
+  margin-bottom: var(--p20);
+}
+
+.card p {
+  margin-top: var(--p10);
+  padding-left: var(--p5);
+  padding-bottom: var(--p5);
+}
+
+.new-sec {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2px;
+}
+
+.new-sec img {
+  margin-bottom: 0px;
+}
+
+.new-sec > div {
+  text-align: end;
+}
+
+.new p {
+  font-size: var(--font12);
+  margin-top: 0px;
+  padding-left: 0px;
+  padding-bottom: 0px;
+}
+
+.new-button {
+  border-radius: 50%;
+  padding: 4px;
+  background: rgb(223, 3, 223);
+}
+
+.dot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
